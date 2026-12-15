@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS student_management CHARACTER SET utf8mb4;
